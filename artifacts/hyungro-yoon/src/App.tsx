@@ -263,12 +263,12 @@ function App() {
               ['2027 (expected)','Ph.D., Communication','Michigan State University · East Lansing, MI'],
               ['2026','Graduate Certificate, Health and Risk Communication','Michigan State University · East Lansing, MI'],
               ['2023','M.A., Communication','Michigan State University · East Lansing, MI'],
-              ['2021','B.A., Communication; minor in Film Studies','University of Utah · Salt Lake City, UT'],
+              ['2021','B.A., Communication','University of Utah · Salt Lake City, UT'],
             ].map(([year, degree, school])=><article key={degree} className="relative pb-7 last:pb-0"><span className="absolute -left-[29px] top-1.5 h-1.5 w-1.5 bg-primary"/><span className="font-mono text-xs text-primary">{year}</span><h3 className="mt-1 text-base">{degree}</h3><p className="mt-1 text-base leading-[1.7] text-muted-foreground">{school}</p></article>)}
           </div></div>
           <div><h3 className="text-sm font-semibold">Industry experience</h3><div className="mt-5 border-l border-border pl-6">
             {[
-              ['2022','Political Camp Intern',"Politician's Election Camp, South Korea"],
+              ['2022','Campaign Intern','Election campaign of politician Kim Eun-hye'],
               ['2020–2021','Media Monitoring Account Executive','Edelman Korea'],
               ['2020–2021','Reporter Intern','Korea Congress Newspaper, South Korea'],
             ].map(([year, role, organization])=><article key={`${year}-${role}`} className="relative pb-7 last:pb-0"><span className="absolute -left-[29px] top-1.5 h-1.5 w-1.5 bg-primary"/><span className="font-mono text-xs text-primary">{year}</span><h4 className="mt-1 text-base">{role}</h4><p className="mt-1 text-base leading-[1.7] text-muted-foreground">{organization}</p></article>)}
